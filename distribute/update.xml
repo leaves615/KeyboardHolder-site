@@ -2,6 +2,17 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <pubDate>Tue, 08 Dec 2026 15:37:32 +0800</pubDate>
+            <sparkle:version>115</sparkle:version>
+            <sparkle:shortVersionString>1.14.18</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/leaves615/KeyboardHolder/releases/download/v1.14.18/KeyboardHolder-1.14.18.zip" length="4351992" type="application/octet-stream" sparkle:edSignature="sPWQ/xFp384R7+anY+p0n8upL9BpsRmszU/s7tCJRZVVr1gAVtJLJcSV0Zb0MceLQUrqUJrdCS/zWA4PiHiVCg=="/>
+            <description><![CDATA[
+                <ul>     <li>修复：第三方输入法（搜狗、微信输入法等）的候选窗被误判成悬浮窗口，导致输入源在本应用与输入法之间来回快速切换的问题。</li>     <li>修复：辅助功能授权晚于应用启动，或运行中被取消后重新勾选时，悬浮窗口与浏览器地址栏切换不生效的问题。</li>     <li>修复：浏览器域名缓存改为按进程区分，多个浏览器实例各自记住自己的当前域名，域名规则不再互相串。</li>     <li>修复：新启动的应用实例偶尔取不到 AX Application，导致该实例地址栏切换与输入法切换延迟；现在按短延迟重试获取。</li> </ul> 
+            ]]>
+            </description>
+        </item>
+        <item>
             <pubDate>Sun, 18 Oct 2026 10:31:09 +0800</pubDate>
             <sparkle:version>113</sparkle:version>
             <sparkle:shortVersionString>1.14.16</sparkle:shortVersionString>
