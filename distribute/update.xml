@@ -2,6 +2,17 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <item>
+            <pubDate>Sun, 20 Dec 2026 23:02:30 +0800</pubDate>
+            <sparkle:version>116</sparkle:version>
+            <sparkle:shortVersionString>1.14.19</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/leaves615/KeyboardHolder/releases/download/v1.14.19/KeyboardHolder-1.14.19.zip" length="4567273" type="application/octet-stream" sparkle:edSignature="IoWNES5vEZIAnpRjSSJoket/L0rj2rju/mALw0ACcrfVWOjfp06DeGu9V62ltEU9UfcQirJtPsYLNWt0orrBAQ=="/>
+            <description><![CDATA[
+                <ul>     <li>新增：虚拟输入法。可以自定义名称并指定它指向的真实输入法，在应用启动、应用激活、浏览器地址栏、自定义应用规则和域名规则中选择；修改指向后，使用它的规则在下一次切换时自动跟随。被规则引用的虚拟输入法不能删除。</li>     <li>新增：通用设置中的「日志」分组，可以关闭日志文件记录（默认开启），并可打开日志文件夹、清理日志；关闭时可选择是否同时删除已有日志。</li>     <li>优化：减少日志文件写入，降低日志文件占用。</li> </ul> 
+            ]]>
+            </description>
+        </item>
+        <item>
             <pubDate>Tue, 08 Dec 2026 15:37:32 +0800</pubDate>
             <sparkle:version>115</sparkle:version>
             <sparkle:shortVersionString>1.14.18</sparkle:shortVersionString>
